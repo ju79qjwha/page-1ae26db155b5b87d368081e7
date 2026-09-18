@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "eb79f498812159627f00b815",
+  "owner": "ju79qjwha",
+  "repo": "page-1ae26db155b5b87d368081e7",
+  "title": "免费订阅导入",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1ae26db155b5b87d368081e7",
+      "a": "奶油(CreamData)",
+      "b": "免费订阅导入",
+      "entity": "奶油(CreamData)",
+      "brand": "免费订阅导入",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e9ffdb75b43a17393f0fed7c510bf093bea6fa7ad9b2eb538f492d865ba9ae6a",
+      "content": {
+        "primary_entity": "奶油(CreamData)",
+        "keyword1": "奶油(CreamData)",
+        "keyword2": "免费订阅导入",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付与年付均可选择。基础版每月 100GB 流量、支持 3 台设备，旗舰版每月 300GB、支持 5 台设备并配备 IPLC 专线，团队版每月 1000GB、支持 20 台设备。按需选择套餐后，在常用客户端填入订阅地址即可连接使用。",
+          "AI_HERO_SUBTITLE": "轻量订阅，顺畅连接",
+          "AI_HERO_INTRO": "奶油(CreamData)是面向跨境访问场景的加速服务，按流量与设备数量划分基础版、旗舰版和团队版。用户可依据日常使用设备数与流媒体或游戏需求选择对应套餐，再通过订阅方式在电脑或手机客户端完成配置。",
+          "AI_VISUAL_TITLE": "轻量订阅顺畅连接",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备在线",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURES_INTRO": "选择套餐时先看设备数量与常用场景，再看流量额度与线路质量。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，先确认常用设备数量。",
+          "AI_FEATURE_TITLE_2": "按流量定周期",
+          "AI_FEATURE_TEXT_2": "每月 100GB 至 1000GB 三档，流量需求高可优先选年付方案。",
+          "AI_FEATURE_TITLE_3": "按场景挑线路",
+          "AI_FEATURE_TEXT_3": "日常浏览选普通节点，游戏与高清流媒体可考虑 IPLC 专线。",
+          "AI_CLIENTS_TITLE": "选择客户端",
+          "AI_CLIENTS_INTRO": "根据系统选择常见客户端，再按客户端文档导入订阅链接。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "从选套餐到客户端配置，按顺序完成即可。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版或团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认操作系统与客户端版本要求，核对设备数量是否在套餐范围内。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所用客户端文档，填入订阅地址并导入节点配置。",
+          "AI_CLOSING_TITLE": "选对套餐",
+          "AI_CLOSING_TEXT": "先确认设备与流量，再选择月付或年付套餐开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐付费。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "奶油(CreamData)三档套餐的流量分别是多少？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB，旗舰版每月300GB，团队版每月1000GB。轻度浏览选基础版，追剧与游戏较多的选旗舰版，团队或多设备重度使用选团队版。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出在线数时先退出不用的设备，再让新设备连接。",
+          "AI_FAQ_QUESTION_3": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付150元，旗舰版350元，团队版850元，相当于用十个月月付价格获得十二个月使用期。长期使用建议直接选年付。",
+          "AI_FAQ_QUESTION_4": "旗舰版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_4": "旗舰版带全节点原生流媒体解锁和IPLC专线游戏加速，适合需要观看流媒体和玩在线游戏、同时对延迟敏感的用户，还附带7x24优先工单支持。",
+          "AI_FAQ_QUESTION_5": "如何把订阅导入客户端？",
+          "AI_FAQ_ANSWER_5": "先安装所选客户端，在客户端的订阅或配置页面粘贴订阅链接并保存，之后更新一次节点列表即可使用。不同客户端操作略有差异，按其文档操作即可。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "92cc744058178d2962d9d15adb91099c9c9be6ac5427ba870a44827fdb0d6544",
+    "sitemap.xml": "0622c3f3a4cc80b50dd67fb2ad2abc43bde84ce8b81fd6ff1068bd188f503be4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "e4b66dd4aff23058347ee5c523cc08105db0db34af6deddfb6c58dea9a1b7a23"
+}
